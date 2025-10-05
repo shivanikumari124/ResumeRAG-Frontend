@@ -1,0 +1,75 @@
+:root {
+  --bg: #0b0c0f;
+  --panel: #13151a;
+  --text: #ebedf0;
+  --muted: #a6abb6;
+  --accent: #33a1fd;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif;
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+header,
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+nav {
+  display: flex;
+  gap: 12px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid #23262d;
+  border-radius: 10px;
+  padding: 16px;
+}
+input,
+textarea,
+button,
+select {
+  background: #0f1115;
+  color: var(--text);
+  border: 1px solid #23262d;
+  border-radius: 8px;
+  padding: 10px 12px;
+  width: 100%;
+}
+button {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #06121a;
+  font-weight: 600;
+  cursor: pointer;
+}
+label {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.form-row {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.list {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.small {
+  color: var(--muted);
+  font-size: 12px;
+}
